@@ -22,10 +22,22 @@ ReadCo es un lector para Windows que abre tus cómics, mangas, libros electróni
 - 📚 **Todos tus formatos:** CBR, CBZ, CB7, CBT, ZIP, RAR, 7Z, TAR, PDF, EPUB y carpetas de imágenes.
 - 🗂️ **Biblioteca:** portadas automáticas, series, colecciones, favoritos, etiquetas, historial y estadísticas de lectura.
 - 📖 **Lector cómodo:** doble página, página única o desplazamiento vertical; modo manga (derecha a izquierda); zoom; pantalla completa; marcadores y notas.
-- 🤖 **Asistente de IA (opcional):** selecciona un texto y pide que lo traduzca, explique términos y conceptos o te diga por qué se expresa así en inglés. Usa tu propia clave de [DeepSeek](https://platform.deepseek.com), guardada cifrada en tu equipo.
+- 🤖 **Asistente de IA (opcional, requiere tu propia clave de DeepSeek):** selecciona un texto y pide que lo traduzca, explique términos y conceptos o te diga por qué se expresa así en inglés. [Ver cómo activarlo ↓](#-asistente-de-ia-cómo-activarlo)
 - 🎨 **8 temas:** Noche, Claro, Ámbar, Neón, Carmesí, Medianoche, Lavanda y Grafito.
 - ⚡ **Rápido con bibliotecas grandes:** prepara miles de cómics en segundo plano sin congelar la ventana, con opciones de GPU y rendimiento.
 - ❓ **Manual de ayuda** integrado (tecla F1).
+
+### 🤖 Asistente de IA: cómo activarlo
+
+> [!IMPORTANT]
+> **ReadCo no incluye inteligencia artificial propia ni saldo de IA.** El asistente funciona conectándose a **DeepSeek**, un servicio externo de pago por uso. Para usarlo necesitas **crear tu propia cuenta en DeepSeek, recargar saldo y pegar tu clave de API en ReadCo**. Sin esa clave, el asistente no funciona; el resto de la app sí, completa y gratis.
+
+1. Crea una cuenta en **[platform.deepseek.com](https://platform.deepseek.com)**.
+2. Recarga saldo en tu cuenta de DeepSeek (cobran por uso; traducir y explicar textos cortos cuesta muy poco).
+3. En DeepSeek, entra a **API Keys → Create new API key** y copia la clave (empieza por ).
+4. En ReadCo abre **Asistente IA** (panel derecho o tecla ), pega la clave y pulsa **Guardar y probar**.
+
+La clave se guarda **cifrada en tu equipo** y solo se envía a DeepSeek. Los textos que consultes se envían a DeepSeek para procesarlos y se rigen por sus condiciones. El costo del servicio lo pagas directamente a DeepSeek; ReadCo no cobra nada por esto.
 
 ### Temas
 | Claro | Ámbar | Lavanda |
