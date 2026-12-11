@@ -61,6 +61,9 @@ Entra a **[Releases](https://github.com/Al0l0/ReadCo-App/releases/latest)** y el
 | `ReadCo-Setup-x.y.z.exe` | **Instalador** (recomendado): crea accesos directos y se puede desinstalar desde Windows. |
 | `ReadCo-Portable-x.y.z.exe` | **Portable**: no se instala; ideal para una memoria USB. |
 
+> [!NOTE]
+> **La versión portable tarda unos 20–30 segundos en abrir**, porque cada vez se descomprime antes de arrancar. Mientras tanto verás una pantalla de carga de ReadCo: espera a que aparezca la ventana, no hace falta ejecutarla como administrador. El **instalador** abre en uno o dos segundos.
+
 ### “Windows protegió su PC”
 ReadCo todavía no tiene firma digital (un certificado de pago), así que Windows SmartScreen puede mostrar este aviso la primera vez. Para abrirlo, pulsa **Más información → Ejecutar de todas formas**. Descarga ReadCo solo desde esta página oficial.
 
