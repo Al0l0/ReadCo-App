@@ -9,7 +9,7 @@ Gratis · Instalable o portable · Hecho por <a href="https://alejandroceve.com"
 <p align="center">
   <a href="https://github.com/Al0l0/ReadCo-App/releases/latest"><b>⬇️ Descargar la última versión</b></a>
   &nbsp;·&nbsp;
-  <a href="https://alejandroceve.com"><b>❤️ Apoyar el proyecto</b></a>
+  <a href="https://checkout.wompi.co/l/8ZQ6bK"><b>❤️ Apoyar el proyecto</b></a>
 </p>
 
 ---
@@ -55,7 +55,11 @@ ReadCo todavía no tiene firma digital (un certificado de pago), así que Window
 ---
 
 ## ❤️ Apoya ReadCo
-ReadCo es **gratis** y lo seguirá siendo. Si te resulta útil y quieres ayudar a que siga mejorando, puedes hacer una donación en **[alejandroceve.com](https://alejandroceve.com)**. ¡Gracias!
+ReadCo es **gratis** y lo seguirá siendo. Si te resulta útil y quieres ayudar a que siga mejorando, puedes hacer una donación aquí:
+
+<p align="center"><a href="https://checkout.wompi.co/l/8ZQ6bK"><b>❤️ Donar a ReadCo</b></a></p>
+
+Pago seguro a través de Wompi. ¡Gracias!
 
 ## ¿Encontraste un error o tienes una idea?
 Abre un reporte en **[Issues](https://github.com/Al0l0/ReadCo-App/issues)** y describe qué pasó, qué versión usas y, si puedes, adjunta una captura.
