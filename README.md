@@ -34,8 +34,8 @@ ReadCo es un lector para Windows que abre tus cómics, mangas, libros electróni
 
 1. Crea una cuenta en **[platform.deepseek.com](https://platform.deepseek.com)**.
 2. Recarga saldo en tu cuenta de DeepSeek (cobran por uso; traducir y explicar textos cortos cuesta muy poco).
-3. En DeepSeek, entra a **API Keys → Create new API key** y copia la clave (empieza por ).
-4. En ReadCo abre **Asistente IA** (panel derecho o tecla ), pega la clave y pulsa **Guardar y probar**.
+3. En DeepSeek, entra a **API Keys → Create new API key** y copia la clave (empieza por `sk-`).
+4. En ReadCo abre **Asistente IA** (panel derecho o tecla `I`), pega la clave y pulsa **Guardar y probar**.
 
 La clave se guarda **cifrada en tu equipo** y solo se envía a DeepSeek. Los textos que consultes se envían a DeepSeek para procesarlos y se rigen por sus condiciones. El costo del servicio lo pagas directamente a DeepSeek; ReadCo no cobra nada por esto.
 
