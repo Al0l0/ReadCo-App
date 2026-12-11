@@ -1,0 +1,69 @@
+<p align="center">
+  <img src="capturas/theme-neon.png" alt="ReadCo con el tema Neón" width="900">
+</p>
+
+<h1 align="center">ReadCo</h1>
+<p align="center"><b>Lector de cómics, libros y PDF para Windows</b><br>
+Gratis · Instalable o portable · Hecho por <a href="https://alejandroceve.com">alejandroceve.com</a></p>
+
+<p align="center">
+  <a href="https://github.com/Al0l0/ReadCo-App/releases/latest"><b>⬇️ Descargar la última versión</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://alejandroceve.com"><b>❤️ Apoyar el proyecto</b></a>
+</p>
+
+---
+
+## ¿Qué es ReadCo?
+
+ReadCo es un lector para Windows que abre tus cómics, mangas, libros electrónicos y PDF en una sola biblioteca, con un asistente de IA que te ayuda a traducir y entender textos en inglés.
+
+### Funciones
+- 📚 **Todos tus formatos:** CBR, CBZ, CB7, CBT, ZIP, RAR, 7Z, TAR, PDF, EPUB y carpetas de imágenes.
+- 🗂️ **Biblioteca:** portadas automáticas, series, colecciones, favoritos, etiquetas, historial y estadísticas de lectura.
+- 📖 **Lector cómodo:** doble página, página única o desplazamiento vertical; modo manga (derecha a izquierda); zoom; pantalla completa; marcadores y notas.
+- 🤖 **Asistente de IA (opcional):** selecciona un texto y pide que lo traduzca, explique términos y conceptos o te diga por qué se expresa así en inglés. Usa tu propia clave de [DeepSeek](https://platform.deepseek.com), guardada cifrada en tu equipo.
+- 🎨 **8 temas:** Noche, Claro, Ámbar, Neón, Carmesí, Medianoche, Lavanda y Grafito.
+- ⚡ **Rápido con bibliotecas grandes:** prepara miles de cómics en segundo plano sin congelar la ventana, con opciones de GPU y rendimiento.
+- ❓ **Manual de ayuda** integrado (tecla F1).
+
+### Temas
+| Claro | Ámbar | Lavanda |
+|---|---|---|
+| ![Claro](capturas/theme-claro.png) | ![Ámbar](capturas/theme-ambar.png) | ![Lavanda](capturas/theme-lavanda.png) |
+| **Carmesí** | **Medianoche** | **Grafito** |
+| ![Carmesí](capturas/theme-carmesi.png) | ![Medianoche](capturas/theme-medianoche.png) | ![Grafito](capturas/theme-grafito.png) |
+
+![Biblioteca con el tema Claro](capturas/biblioteca-claro.png)
+
+---
+
+## Descargar e instalar
+
+Requisitos: **Windows 10 u 11 de 64 bits**.
+
+Entra a **[Releases](https://github.com/Al0l0/ReadCo-App/releases/latest)** y elige una opción:
+
+| Archivo | Para quién |
+|---|---|
+| `ReadCo-Setup-x.y.z.exe` | **Instalador** (recomendado): crea accesos directos y se puede desinstalar desde Windows. |
+| `ReadCo-Portable-x.y.z.exe` | **Portable**: no se instala; ideal para una memoria USB. |
+
+### “Windows protegió su PC”
+ReadCo todavía no tiene firma digital (un certificado de pago), así que Windows SmartScreen puede mostrar este aviso la primera vez. Para abrirlo, pulsa **Más información → Ejecutar de todas formas**. Descarga ReadCo solo desde esta página oficial.
+
+---
+
+## ❤️ Apoya ReadCo
+ReadCo es **gratis** y lo seguirá siendo. Si te resulta útil y quieres ayudar a que siga mejorando, puedes hacer una donación en **[alejandroceve.com](https://alejandroceve.com)**. ¡Gracias!
+
+## ¿Encontraste un error o tienes una idea?
+Abre un reporte en **[Issues](https://github.com/Al0l0/ReadCo-App/issues)** y describe qué pasó, qué versión usas y, si puedes, adjunta una captura.
+
+---
+
+## Licencia
+ReadCo es **software gratuito, no de código abierto**: puedes descargarlo y usarlo libremente, pero no está permitido modificarlo ni redistribuirlo. Consulta [LICENSE](LICENSE).
+ReadCo incluye componentes de terceros bajo sus propias licencias: consulta [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+© 2026 [alejandroceve.com](https://alejandroceve.com) · Todos los derechos reservados.
