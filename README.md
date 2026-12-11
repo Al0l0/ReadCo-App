@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">ReadCo</h1>
-<p align="center"><b>Lector de cómics, libros y PDF para Windows</b><br>
+<p align="center"><b>Lector de cómics, libros y PDF para Windows y Android</b><br>
 Gratis · Instalable o portable · Hecho por <a href="https://alejandroceve.com">alejandroceve.com</a></p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Gratis · Instalable o portable · Hecho por <a href="https://alejandroceve.com"
 
 ## ¿Qué es ReadCo?
 
-ReadCo es un lector para Windows que abre tus cómics, mangas, libros electrónicos y PDF en una sola biblioteca, con un asistente de IA que te ayuda a traducir y entender textos en inglés.
+ReadCo es un lector para Windows y Android que abre tus cómics, mangas, libros electrónicos y PDF en una sola biblioteca, con un asistente de IA que te ayuda a traducir y entender textos en inglés.
 
 ### Funciones
 - 📚 **Todos tus formatos:** CBR, CBZ, CB7, CBT, ZIP, RAR, 7Z, TAR, PDF, EPUB y carpetas de imágenes.
@@ -28,6 +28,7 @@ ReadCo es un lector para Windows que abre tus cómics, mangas, libros electróni
 - 🤖 **Asistente de IA (opcional, requiere tu propia clave de DeepSeek):** selecciona un texto y pide que lo traduzca, explique términos y conceptos o te diga por qué se expresa así en inglés. [Ver cómo activarlo ↓](#-asistente-de-ia-cómo-activarlo)
 - 🎨 **8 temas:** Noche, Claro, Ámbar, Neón, Carmesí, Medianoche, Lavanda y Grafito.
 - ⚡ **Rápido con bibliotecas grandes:** prepara miles de cómics en segundo plano sin congelar la ventana, con opciones de GPU y rendimiento.
+- 📱 **También en Android:** la misma biblioteca y el mismo lector en tu teléfono; desliza para pasar página, pellizca para hacer zoom y usa la lupa con el dedo.
 - ❓ **Manual de ayuda** integrado (tecla F1).
 
 ### 🤖 Asistente de IA: cómo activarlo
@@ -55,7 +56,7 @@ La clave se guarda **cifrada en tu equipo** y solo se envía a DeepSeek. Los tex
 
 ## Descargar e instalar
 
-Requisitos: **Windows 10 u 11 de 64 bits**.
+Requisitos: **Windows 10 u 11 de 64 bits**, o **Android 8.0 o superior**.
 
 Entra a **[Releases](https://github.com/Al0l0/ReadCo-App/releases/latest)** y elige una opción:
 
@@ -63,6 +64,7 @@ Entra a **[Releases](https://github.com/Al0l0/ReadCo-App/releases/latest)** y el
 |---|---|
 | `ReadCo-Setup-x.y.z.exe` | **Instalador** (recomendado): crea accesos directos y se puede desinstalar desde Windows. |
 | `ReadCo-Portable-x.y.z.exe` | **Portable**: no se instala; ideal para una memoria USB. |
+| `ReadCo-Android-x.y.z.apk` | **Android**: cópialo al teléfono y ábrelo. La primera vez, Android pide permitir *instalar apps de origen desconocido*. Para actualizar, instala el nuevo APK encima: tu biblioteca se conserva. |
 
 > [!NOTE]
 > **La versión portable tarda unos 20–30 segundos en abrir**, porque cada vez se descomprime antes de arrancar. Mientras tanto verás una pantalla de carga de ReadCo: espera a que aparezca la ventana, no hace falta ejecutarla como administrador. El **instalador** abre en uno o dos segundos.
