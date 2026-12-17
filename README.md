@@ -57,7 +57,7 @@ La clave se guarda **cifrada en tu equipo** y solo se envía a DeepSeek. Los tex
 
 ## Descargar e instalar
 
-Requisitos: **Windows 10 u 11 de 64 bits**, o **Android 8.0 o superior**.
+Requisitos: **Windows 10 u 11 de 64 bits**, o **Android 7.0 o superior (teléfonos de 64 bits)**.
 
 Entra a **[Releases](https://github.com/Al0l0/ReadCo-App/releases/latest)** y elige una opción:
 
