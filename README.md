@@ -26,7 +26,7 @@ ReadCo es un lector para Windows y Android que abre tus cómics, mangas, libros 
 - 🔍 **Lupa:** pasa el ratón por la página para ver de cerca un dibujo o leer un bocadillo pequeño (tecla `L` o mantén el clic derecho). Aumento hasta 6× y nitidez real en PDF.
 - 🔄 **Sincroniza entre tus equipos:** notas, marcadores, progreso, colecciones y estadísticas viajan a tus otros PC a través de tu Google Drive, OneDrive o Dropbox.
 - ⬆️ **Se actualiza sola:** la versión instalable descarga las nuevas versiones en segundo plano; la portable te avisa.
-- 🤖 **Asistente de IA (opcional, requiere tu propia clave de DeepSeek):** selecciona un texto y pide que lo traduzca, explique términos y conceptos o te diga por qué se expresa así en inglés. [Ver cómo activarlo ↓](#-asistente-de-ia-cómo-activarlo)
+- 🤖 **Asistente de IA (opcional, requiere tu propia clave de DeepSeek o de Claude):** selecciona un texto y pide que lo traduzca, explique términos y conceptos o te diga por qué se expresa así en inglés. [Ver cómo activarlo ↓](#-asistente-de-ia-cómo-activarlo)
 - 🎨 **8 temas:** Noche, Claro, Ámbar, Neón, Carmesí, Medianoche, Lavanda y Grafito.
 - ⚡ **Rápido con bibliotecas grandes:** prepara miles de cómics en segundo plano sin congelar la ventana, con opciones de GPU y rendimiento.
 - 📱 **También en Android:** la misma biblioteca y el mismo lector en tu teléfono; desliza para pasar página, pellizca para hacer zoom y usa la lupa con el dedo. Se sincroniza con tu PC a través de Google Drive.
@@ -35,14 +35,16 @@ ReadCo es un lector para Windows y Android que abre tus cómics, mangas, libros 
 ### 🤖 Asistente de IA: cómo activarlo
 
 > [!IMPORTANT]
-> **ReadCo no incluye inteligencia artificial propia ni saldo de IA.** El asistente funciona conectándose a **DeepSeek**, un servicio externo de pago por uso. Para usarlo necesitas **crear tu propia cuenta en DeepSeek, recargar saldo y pegar tu clave de API en ReadCo**. Sin esa clave, el asistente no funciona; el resto de la app sí, completa y gratis.
+> **ReadCo no incluye inteligencia artificial propia ni saldo de IA.** El asistente funciona conectándose a **DeepSeek** o a **Claude** (de Anthropic), servicios externos de pago por uso. Para usarlo necesitas **crear tu propia cuenta en uno de ellos, recargar saldo y pegar tu clave de API en ReadCo**. Sin esa clave, el asistente no funciona; el resto de la app sí, completa y gratis.
 
 1. Crea una cuenta en **[platform.deepseek.com](https://platform.deepseek.com)**.
 2. Recarga saldo en tu cuenta de DeepSeek (cobran por uso; traducir y explicar textos cortos cuesta muy poco).
 3. En DeepSeek, entra a **API Keys → Create new API key** y copia la clave (empieza por `sk-`).
 4. En ReadCo abre **Asistente IA** (panel derecho o tecla `I`), pega la clave y pulsa **Guardar y probar**.
 
-La clave se guarda **cifrada en tu equipo** y solo se envía a DeepSeek. Los textos que consultes se envían a DeepSeek para procesarlos y se rigen por sus condiciones. El costo del servicio lo pagas directamente a DeepSeek; ReadCo no cobra nada por esto.
+**Claude, como respaldo o como único servicio (opcional):** crea una clave en **[platform.claude.com](https://platform.claude.com/settings/keys)** (empieza por `sk-ant-`) y pégala en **Ajustes → Asistente IA**. Si tienes las dos claves, contesta DeepSeek; si falla, se queda sin saldo o no responde, contesta Claude y ReadCo te lo indica. Claude cuesta más que DeepSeek, y su API se paga aparte de una suscripción a claude.ai.
+
+Cada clave se guarda **cifrada en tu equipo**, no se sincroniza y solo se envía a su propio servicio. Los textos que consultes, con el título del libro y lo anterior de esa conversación, se envían al servicio que contesta (DeepSeek o Anthropic; si DeepSeek falla, pueden llegar a los dos) y se rigen por sus condiciones. El costo lo pagas directamente a cada servicio; ReadCo no cobra nada por esto.
 
 ### Temas
 | Claro | Ámbar | Lavanda |
