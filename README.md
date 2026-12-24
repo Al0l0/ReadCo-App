@@ -26,6 +26,8 @@ ReadCo es un lector para Windows y Android que abre tus cómics, mangas, libros 
 - 🔍 **Lupa:** pasa el ratón por la página para ver de cerca un dibujo o leer un bocadillo pequeño (tecla `L` o mantén el clic derecho). Aumento hasta 6× y nitidez real en PDF.
 - 🔎 **Busca dentro de tus libros:** encuentra una palabra o frase en todo un EPUB o PDF, con o sin acentos (Ctrl+F en Windows).
 - 📤 **Comparte tus archivos:** envíalos por WhatsApp, Telegram, correo u otras apps, desde Windows y desde Android.
+- 🖼️ **Visor de imágenes:** abre tus fotos o carpetas de imágenes con miniaturas, zoom, giro, presentación automática y datos de la foto, sin mezclarlas con tu biblioteca.
+- 📚 **Convierte carpetas de imágenes en CBZ o PDF:** en el orden que elijas y sin tocar los originales, en Windows y en Android.
 - 💡 **Pantalla encendida mientras lees:** no se apaga a mitad de página.
 - 🔄 **Sincroniza entre tus equipos:** notas, marcadores, progreso, colecciones y estadísticas viajan a tus otros PC a través de tu Google Drive, OneDrive o Dropbox.
 - ⬆️ **Se actualiza sola:** la versión instalable descarga las nuevas versiones en segundo plano; la portable te avisa.
